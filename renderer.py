@@ -1,5 +1,5 @@
 import math
-import turtle #turtle for now
+import turtle # turtle for now
 
 class Camera():
     def __init__(self, id, x, y, z, theta, psi, fov):
